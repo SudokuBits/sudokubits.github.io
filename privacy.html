@@ -55,7 +55,7 @@
     <header class="legal-heading">
       <p class="eyebrow">App policies</p>
       <h1>SudokuBits privacy policy</h1>
-      <p class="updated">Last updated: November 7, 2026</p>
+      <p class="updated">Last updated: December 2, 2026</p>
       <nav class="langs" aria-label="Document language">
         <a href="privacy.html" lang="en" hreflang="en" aria-current="page">English</a>
         <a href="th/privacy.html" lang="th" hreflang="th">ภาษาไทย</a>
@@ -67,7 +67,7 @@
 <div class="note">
   <p><strong>In short:</strong> your game stays on your phone. If you connect Google Play Games, your
   progress is also saved in your own Google account and your scores can show on public leaderboards.
-  Ads are optional, come from Google AdMob and are not personalized. We have no server, no analytics,
+  Ads are optional, come from Unity (Unity LevelPlay) and are not personalized. We have no server, no analytics,
   and we never sell your data.</p>
 </div>
 
@@ -103,23 +103,28 @@ the controller of the personal data described here. Contact for anything about y
 <p>Google handles this data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
 You can change who sees your game activity in the Google Play Games app's settings.</p>
 
-<h2 id="ads">Ads (Google AdMob)</h2>
-<p>The Shop offers optional rewarded ads: you watch one only when you tap "Watch an ad", and it gives you
-coins. There are no other ads. We ask Google for <strong>non-personalized ads only</strong> (with restricted
-data processing), so ads aren't based on your activity in other apps or websites.</p>
-<p>When an ad loads or plays, the Google Mobile Ads SDK in the app collects and shares with Google:</p>
+<h2 id="ads">Ads (Unity LevelPlay)</h2>
+<p>The app offers optional rewarded ads in two places, and you watch one only when you tap "Watch an ad":
+in the Shop, where an ad gives you coins, and on a daily puzzle's "Out of hearts", where an ad gives you
+your hearts back. There are no other ads, and never an ad while you play. Ads come from Unity through
+Unity LevelPlay, using Unity's own ironSource Ads network. The app tells Unity that it has <strong>no consent
+for personalized ads</strong> and that your data must not be sold, so ads aren't based on your activity in
+other apps or websites.</p>
+<p>When an ad loads or plays, the LevelPlay SDK in the app collects the following for Unity:</p>
 <div class="table-wrap" role="region" aria-labelledby="ads" tabindex="0">
 <table>
   <tr><th scope="col">Data</th><th scope="col">Why</th></tr>
-  <tr><td>IP address (Google may estimate a rough location from it)</td><td>Showing ads, ad measurement, fraud prevention</td></tr>
-  <tr><td>Ad interactions (for example app launches, taps and video views)</td><td>Showing ads, ad measurement, analytics, fraud prevention</td></tr>
-  <tr><td>Diagnostics (for example app launch time and performance)</td><td>Analytics and fraud prevention</td></tr>
-  <tr><td>Device identifiers (the app set ID)</td><td>Ad measurement, analytics and fraud prevention</td></tr>
+  <tr><td>Approximate location (estimated from your IP address)</td><td>Showing ads, analytics, fraud prevention and security</td></tr>
+  <tr><td>Ad interactions (for example ad views and taps)</td><td>Showing ads, analytics, fraud prevention and security</td></tr>
+  <tr><td>Device or other identifiers</td><td>Showing ads, analytics, fraud prevention and security</td></tr>
+  <tr><td>Diagnostics (for example app performance)</td><td>Analytics, fraud prevention and security</td></tr>
 </table>
 </div>
-<p>This data is encrypted in transit. The app does not use the Android advertising ID. Google uses this data as
-described in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>.
-Ads appear only once you have seen a short notice in the Shop.</p>
+<p>This data is encrypted in transit. The app does not read the Android advertising ID. The ads SDK starts only
+when you first open the Shop or when a daily puzzle is down to its last heart, and your first ad comes only
+after a short notice about ads. Unity uses this data as described in its
+<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Game Player and App User Privacy Policy</a>,
+which also says how to ask Unity about the data it holds.</p>
 
 <h2 id="dont">What we don't do</h2>
 <ul>
@@ -137,7 +142,8 @@ under 13 has used the leaderboards or cloud save, contact us and we will help re
 <ul>
   <li>On your phone: until you delete it, clear the app's data or uninstall the app.</li>
   <li>Cloud save: until you delete it in the app or in your Google account.</li>
-  <li>Leaderboard scores and ad data: as long as Google keeps them under its own policies.</li>
+  <li>Leaderboard scores: as long as Google keeps them under its own policies.</li>
+  <li>Ad data: as long as Unity keeps it under its own policies.</li>
 </ul>
 
 <h2 id="rights">Your rights</h2>
@@ -152,12 +158,12 @@ under 13 has used the leaderboards or cloud save, contact us and we will help re
   <li>complain to your data protection authority.</li>
 </ul>
 <p><strong>How to use them:</strong> most of your data is only on your phone, where you control it. For the
-cloud save, use Delete cloud save in the app. For your Google Play Games profile and ad data, use your Google account
-settings. For anything else, email <a href="mailto:support.sudokubits@gmail.com">support.sudokubits@gmail.com</a>;
+cloud save, use Delete cloud save in the app. For your Google Play Games profile, use your Google account
+settings. For ad data, see Unity's privacy policy (linked under <a href="#ads">Ads</a>). For anything else, email <a href="mailto:support.sudokubits@gmail.com">support.sudokubits@gmail.com</a>;
 we answer within 30 days. Requests are free of charge.</p>
 <p><strong>Legal basis:</strong> providing the game you ask for (the data on your phone, and the cloud save once
 you connect) and your consent (connecting Google Play Games and choosing to watch an ad).</p>
-<p>Google stores and processes data on servers in many countries, including outside your own.</p>
+<p>Google and Unity store and process data on servers in many countries, including outside your own.</p>
 
 <h2 id="where">Where you live</h2>
 <p>SudokuBits is offered in the Philippines, the United States, Canada, Singapore, Thailand, Japan,
@@ -191,19 +197,20 @@ data, or stop providing it to third parties. Requests are free of charge. This p
 <h3>Hong Kong</h3>
 <p>Under the Personal Data (Privacy) Ordinance (Cap. 486), the data user and contact is J.C. Calayag
 (<a href="mailto:support.sudokubits@gmail.com">support.sudokubits@gmail.com</a>). The app itself sends nothing
-to us. Your data is used only for the purposes in this policy, and only Google receives it: for the optional
-rewarded ads (Google AdMob, see <a href="#ads">Ads</a>) and, only if you connect, for Google Play Games
-(public leaderboards and the cloud save in your own Google account). You can ask for access to, or
-correction of, your personal data: delete your cloud save in the app (Settings → Google Play Games → Delete
-cloud save), use your Google account settings, or email us. You can also contact the Office of the Privacy
+to us. Your data is used only for the purposes in this policy, and only two companies receive it: Unity, for
+the optional rewarded ads (Unity LevelPlay, see <a href="#ads">Ads</a>), and Google, only if you connect, for
+Google Play Games (public leaderboards and the cloud save in your own Google account). You can ask for access
+to, or correction of, your personal data: delete your cloud save in the app (Settings → Google Play Games →
+Delete cloud save), use your Google account settings, ask Unity about ad data (see its privacy policy under
+<a href="#ads">Ads</a>), or email us. You can also contact the Office of the Privacy
 Commissioner for Personal Data (PCPD).</p>
 <h3>Malaysia</h3>
 <p>Under the Personal Data Protection Act 2010, as amended in 2024, the data controller and contact is
 J.C. Calayag (<a href="mailto:support.sudokubits@gmail.com">support.sudokubits@gmail.com</a>). The app itself
 sends nothing to us. Both uses of your data are your choice: you see an ad only when you tap "Watch an ad",
-and you use Google Play Games only if you connect it. The game works fully without either. Google receives
-the data described under <a href="#ads">Ads</a> and <a href="#play-games">Google Play Games</a>, for those
-purposes only. You may ask to access or correct your personal data, or to have it sent to another service
+and you use Google Play Games only if you connect it. The game works fully without either. Unity receives
+the data described under <a href="#ads">Ads</a>, and Google the data described under
+<a href="#play-games">Google Play Games</a>, for those purposes only. You may ask to access or correct your personal data, or to have it sent to another service
 (data portability): your cloud save is in your own Google account, and for anything else email us. You can
 also contact the Personal Data Protection Commissioner.</p>
 <h3>Taiwan</h3>
@@ -213,9 +220,10 @@ also contact the Personal Data Protection Commissioner.</p>
     Google Play Games leaderboards and the cloud save. The app itself sends nothing to us.</li>
   <li><strong>Kinds of data:</strong> those listed under <a href="#play-games">Google Play Games</a> and
     <a href="#ads">Ads</a>. We never ask for your name, email or precise location.</li>
-  <li><strong>How long:</strong> the cloud save until you delete it; leaderboard scores and ad data as long as
-    Google's policies say (see <a href="#retention">How long data is kept</a>).</li>
-  <li><strong>Where it goes:</strong> to Google, which stores it on servers in many countries.</li>
+  <li><strong>How long:</strong> the cloud save until you delete it; leaderboard scores as long as Google's
+    policies say, and ad data as long as Unity's policies say (see <a href="#retention">How long data is kept</a>).</li>
+  <li><strong>Where it goes:</strong> ad data to Unity, and Google Play Games data to Google; both store it on
+    servers in many countries.</li>
   <li><strong>Your choice:</strong> if you don't connect Google Play Games or don't watch ads, every part of
     the game still works.</li>
   <li><strong>Your rights:</strong> to see, get a copy of, correct, stop the collection or use of, and
@@ -228,10 +236,10 @@ also contact the Personal Data Protection Commissioner.</p>
 <div class="table-wrap" role="region" aria-labelledby="external-transmission" tabindex="0">
 <table>
   <tr><th scope="col">Sent to</th><th scope="col">What</th><th scope="col">Why</th></tr>
-  <tr><td>Google LLC (Google AdMob, Google Mobile Ads SDK)</td>
-      <td>IP address, ad interactions, diagnostics, app set ID</td>
-      <td>Showing and measuring ads, fraud prevention.
-        <a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
+  <tr><td>Unity Technologies (Unity LevelPlay SDK, ironSource Ads)</td>
+      <td>Approximate location (from the IP address), ad interactions, device identifiers, diagnostics</td>
+      <td>Showing ads, analytics, fraud prevention and security.
+        <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's privacy policy</a></td></tr>
   <tr><td>Google LLC (Google Play Games Services), only if you connect</td>
       <td>Google Play Games player ID, scores with their tag, the cloud save</td>
       <td>Leaderboards and the cloud save.
