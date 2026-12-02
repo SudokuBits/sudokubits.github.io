@@ -55,7 +55,7 @@
     <header class="legal-heading">
       <p class="eyebrow">アプリのポリシー</p>
       <h1>ナンプレBits プライバシーポリシー</h1>
-      <p class="updated">最終更新日：2026年11月7日</p>
+      <p class="updated">最終更新日：2026年12月2日</p>
       <nav class="langs" aria-label="文書の言語">
         <a href="../privacy.html" lang="en" hreflang="en">English</a>
         <a href="../th/privacy.html" lang="th" hreflang="th">ภาษาไทย</a>
@@ -67,7 +67,7 @@
 <div class="note">
   <p><strong>まとめ：</strong>ゲームのデータはあなたのスマートフォンの中に保存されます。Google Play Games に接続すると、
   進行状況はあなた自身の Google アカウントにも保存され、スコアが公開のランキングに表示されることがあります。
-  広告は任意で、Google AdMob から配信され、パーソナライズされません。私たちはサーバーを持たず、
+  広告は任意で、Unity（Unity LevelPlay）から配信され、パーソナライズされません。私たちはサーバーを持たず、
   アクセス解析も行わず、データを販売することもありません。</p>
 </div>
 
@@ -102,23 +102,26 @@
 <p>これらの情報は <a href="https://policies.google.com/privacy?hl=ja">Google プライバシーポリシー</a>に従って Google が取り扱います。
 ゲームアクティビティの公開範囲は Google Play Games アプリの設定で変更できます。</p>
 
-<h2 id="ads">広告（Google AdMob）</h2>
-<p>ショップには任意のリワード広告があります。「広告を見る」をタップしたときだけ再生され、コインがもらえます。それ以外の広告はありません。
-私たちは Google に<strong>パーソナライズされない広告のみ</strong>（データ処理の制限付き）を依頼しているため、
+<h2 id="ads">広告（Unity LevelPlay）</h2>
+<p>アプリには任意のリワード広告が2か所にあり、「広告を見る」をタップしたときだけ再生されます。ショップではコインがもらえ、
+デイリーパズルで「ハートがなくなりました」となったときにはハートが戻ります。それ以外の広告はなく、プレイ中に広告が出ることもありません。
+広告は Unity から Unity LevelPlay を通じて、Unity 自身の ironSource Ads ネットワークで配信されます。アプリは Unity に対し、
+<strong>パーソナライズ広告への同意がないこと</strong>とデータを販売しないことを伝えているため、
 広告はほかのアプリやウェブサイトでの利用状況に基づくものではありません。</p>
-<p>広告の読み込みや再生のとき、アプリ内の Google Mobile Ads SDK が次の情報を収集し、Google と共有します。</p>
+<p>広告の読み込みや再生のとき、アプリ内の LevelPlay SDK が Unity のために次の情報を収集します。</p>
 <div class="table-wrap" role="region" aria-labelledby="ads" tabindex="0">
 <table>
   <tr><th scope="col">情報</th><th scope="col">目的</th></tr>
-  <tr><td>IP アドレス（Google がおおよその地域を推定することがあります）</td><td>広告の表示、広告の効果測定、不正防止</td></tr>
-  <tr><td>広告への操作（アプリの起動、タップ、動画の視聴など）</td><td>広告の表示、効果測定、分析、不正防止</td></tr>
-  <tr><td>診断情報（アプリの起動時間やパフォーマンスなど）</td><td>分析、不正防止</td></tr>
-  <tr><td>端末の識別子（アプリセットID）</td><td>広告の効果測定、分析、不正防止</td></tr>
+  <tr><td>おおよその位置情報（IP アドレスから推定）</td><td>広告の表示、分析、不正防止とセキュリティ</td></tr>
+  <tr><td>広告への操作（広告の視聴やタップなど）</td><td>広告の表示、分析、不正防止とセキュリティ</td></tr>
+  <tr><td>端末などの識別子</td><td>広告の表示、分析、不正防止とセキュリティ</td></tr>
+  <tr><td>診断情報（アプリのパフォーマンスなど）</td><td>分析、不正防止とセキュリティ</td></tr>
 </table>
 </div>
-<p>これらの情報は送信時に暗号化されます。アプリは Android の広告IDを使いません。Google による利用方法は
-<a href="https://policies.google.com/technologies/partner-sites?hl=ja">Google によるパートナーのサイトやアプリからの情報の使用</a>をご覧ください。
-広告は、ショップで短いお知らせを確認した後にだけ表示されます。</p>
+<p>これらの情報は送信時に暗号化されます。アプリは Android の広告IDを読み取りません。広告の SDK が動き始めるのは、
+初めてショップを開いたときか、デイリーパズルのハートが残り1つになったときだけで、最初の広告は広告についての短いお知らせを確認した後にだけ表示されます。
+Unity による利用方法は <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" hreflang="en">Unity の Game Player and App User Privacy Policy</a>（英語）をご覧ください。
+Unity が保有するデータについての問い合わせ方法も書かれています。</p>
 
 <h2 id="dont">私たちがしないこと</h2>
 <ul>
@@ -136,7 +139,8 @@
 <ul>
   <li>スマートフォン内：削除、アプリのデータ消去、アンインストールまで</li>
   <li>クラウドセーブ：アプリまたは Google アカウントで削除するまで</li>
-  <li>ランキングのスコアと広告のデータ：Google のポリシーで定める期間</li>
+  <li>ランキングのスコア：Google のポリシーで定める期間</li>
+  <li>広告のデータ：Unity のポリシーで定める期間</li>
 </ul>
 
 <h2 id="rights">あなたの権利</h2>
@@ -151,12 +155,12 @@
   <li>データ保護当局に苦情を申し立てる</li>
 </ul>
 <p><strong>権利の行使方法：</strong>多くのデータはあなたのスマートフォンの中だけにあり、ご自身で管理できます。クラウドセーブはアプリの「クラウドのセーブを削除」、
-Google Play Games のプロフィールと広告のデータは Google アカウントの設定で管理できます。そのほかは
+Google Play Games のプロフィールは Google アカウントの設定で管理できます。広告のデータについては Unity のプライバシーポリシー（「<a href="#ads">広告</a>」にリンクがあります）をご覧ください。そのほかは
 <a href="mailto:support.sudokubits@gmail.com">support.sudokubits@gmail.com</a> までご連絡ください。30日以内にお返事します。
 手数料はかかりません。</p>
 <p><strong>法的根拠：</strong>ご希望のゲームの提供（スマートフォン内のデータ、接続した場合のクラウドセーブ）と、あなたの同意
 （Google Play Games への接続、広告を見ることの選択）です。</p>
-<p>Google はお住まいの国の外を含む多くの国のサーバーでデータを保存・処理します。</p>
+<p>Google と Unity は、お住まいの国の外を含む多くの国のサーバーでデータを保存・処理します。</p>
 
 <h2 id="where">お住まいの地域別の情報</h2>
 <p>ナンプレBits は、フィリピン、アメリカ、カナダ、シンガポール、タイ、日本、香港、マレーシア、台湾の9か国・地域で提供しています。
@@ -189,10 +193,10 @@ Personal Data Protection Commission（個人データ保護委員会）にもご
 <div class="table-wrap" role="region" aria-labelledby="external-transmission" tabindex="0">
 <table>
   <tr><th scope="col">送信先</th><th scope="col">送信される情報</th><th scope="col">目的</th></tr>
-  <tr><td>Google LLC（Google AdMob、Google Mobile Ads SDK）</td>
-      <td>IP アドレス、広告への操作、診断情報、アプリセットID</td>
-      <td>広告の表示と効果測定、不正防止。
-        <a href="https://policies.google.com/privacy?hl=ja">Google プライバシーポリシー</a></td></tr>
+  <tr><td>Unity Technologies（Unity LevelPlay SDK、ironSource Ads）</td>
+      <td>おおよその位置情報（IP アドレスから）、広告への操作、端末の識別子、診断情報</td>
+      <td>広告の表示、分析、不正防止とセキュリティ。
+        <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" hreflang="en">Unity のプライバシーポリシー</a>（英語）</td></tr>
   <tr><td>Google LLC（Google Play Games サービス）※接続した場合のみ</td>
       <td>Google Play Games のプレイヤーID、タグ付きのスコア、クラウドセーブ</td>
       <td>ランキングとクラウドセーブ。
