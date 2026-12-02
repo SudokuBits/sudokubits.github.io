@@ -2,7 +2,6 @@
   // Runs in <head> before the page paints, so the right theme shows from the first frame.
   const key = "sudokubits-theme";
   const root = document.documentElement;
-  const system = matchMedia("(prefers-color-scheme: dark)");
 
   root.classList.add("js");
 
@@ -15,13 +14,18 @@
     }
   }
 
-  // Follows the phone or computer's setting until the visitor picks one.
+  // Light by default, even when the phone or computer is set to dark; the visitor can pick dark.
+  // The browser bar follows: the ground color of the theme shown.
+  function show(theme) {
+    root.dataset.theme = theme;
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", theme === "dark" ? "#0a0e17" : "#fbfaf7");
+  }
+
   function apply() {
-    root.dataset.theme = stored() ?? (system.matches ? "dark" : "light");
+    show(stored() ?? "light");
   }
 
   apply();
-  system.addEventListener("change", apply);
 
   // ---- Page changes: tell the view transition which way it is going. ----
   // Registered here, in <head>, because pagereveal fires before deferred scripts run.
@@ -65,7 +69,6 @@
 
     sync();
     button.hidden = false;
-    system.addEventListener("change", sync);
     window.addEventListener("pageshow", ({ persisted }) => {
       if (!persisted) return;
       apply();
@@ -73,13 +76,13 @@
     });
     button.addEventListener("click", () => {
       const theme = root.dataset.theme === "dark" ? "light" : "dark";
-      root.dataset.theme = theme;
-      sync();
       try {
         localStorage.setItem(key, theme);
       } catch {
         // The chosen theme still applies to this page.
       }
+      show(theme);
+      sync();
     });
   });
 })();

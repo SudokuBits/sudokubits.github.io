@@ -34,13 +34,18 @@ No build step, no framework, no package manager: plain HTML, CSS and JS served b
 
 | Path | What |
 |---|---|
-| `index.html` | Home page (hero board, modes, Try a puzzle, Learn with Jc, footer) |
-| `privacy.html`, `terms.html` | English policies |
-| `th/`, `ja/` | Thai and Japanese copies of the policies |
-| `style.css` | All styles; tokens at the top |
-| `assets/board.js` | The board, drawn and animated like the app's `SudokuGrid.kt` |
-| `assets/try.js`, `intro.js`, `loop.js`, `site.js`, `theme.js` | The puzzle, intro, hero loop, nav, light/dark |
-| `assets/art/`, `assets/sfx/` | Avatars, ranks and Jc from the app; the app's own sounds |
+| `index.html` | Home page (hero board, Play the four modes, the Tea house avatars, Daily, Grow, Learn with Jc, footer) |
+| `faq.html`, `privacy.html`, `terms.html` | English help and policies |
+| `th/`, `ja/` | Thai and Japanese copies of the help and policies |
+| `style.css` | All styles; tokens at the top (pearl, lacquer and inlay materials, mode coats) |
+| `assets/board.js` | The board, drawn and animated like the app's `SudokuGrid.kt` (all four modes) |
+| `assets/houses.js` | Which cells must differ in each mode, ported from the app's `Houses.kt` |
+| `assets/play.js`, `puzzles.js` | The Play section, and its 48 puzzles from the app's `puzzles.json` (2 per level per mode) |
+| `assets/intro.js`, `loop.js`, `site.js`, `theme.js` | Intro, hero loop, nav and the tile press, light/dark |
+| `assets/icons.svg` | The app's icons as one SVG sprite (`#i-<name>`) |
+| `assets/art/`, `assets/sfx/` | Avatars (the moving Tea house five), ranks and Jc from the app; the app's own sounds |
+| `tools/convert-art.mjs` | Rebuilds the avatars and `icons.svg` from the app: `node tools/convert-art.mjs [app path]` |
+| `tools/serve.mjs` | The local preview server (Node, no packages), used by `.claude/launch.json` |
 
 ## Hard rules (never break)
 
